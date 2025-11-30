@@ -1,0 +1,19 @@
+﻿doc_id,sent_id,sentence,char_len,sentiment,aspect,aspect_confidence,aspect_source
+0,0,"매일 바뀌는 다양한 메뉴, 너무 맛있어요",22,긍정적,"맛,메뉴",1.0,rule
+1,0,맛있어요,4,긍정적,맛,1.0,rule
+2,0,괜찮아요,4,긍정적,만족도,1.0,rule
+3,0,친절해요,4,긍정적,서비스,1.0,rule
+4,0,학관 학식은 너무너무 부실해요 고등학교 급식같애,26,부정적,대기시간,0.532,sbert
+5,0,요즘 좀 맛있어진듯 ?,12,긍정적,맛,1.0,rule
+6,0,친절해요,4,긍정적,서비스,1.0,rule
+7,0,좋아요,3,긍정적,만족도,1.0,rule
+10,0,맛있어요,4,긍정적,맛,1.0,rule
+11,0,https://map.,12,긍정적,주차,0.423,sbert
+11,1,naver.,6,부정적,목적,0.927,sbert
+11,2,com/p/entry/place/1338194138?,29,긍정적,위치,0.487,sbert
+11,3,c=15.,5,긍정적,가격,0.462,sbert
+11,4,"00,0,0,0,dh&placePath=/review?",30,중립적,가격,0.316,sbert
+11,5,additionalHeight=76&fromPanelNum=1&locale=ko&svcName=map_pcv5&timestamp=202511191450&reviewSort=recent&fromPanelNum=1&locale=ko&svcName=map_pcv5&timestamp=202511191450&additionalHeight=76,187,긍정적,주차,0.333,sbert
+12,0,맛있어요,4,긍정적,맛,1.0,rule
+13,0,맛있어요,4,긍정적,맛,1.0,rule
+14,0,좋아요,3,긍정적,만족도,1.0,rule

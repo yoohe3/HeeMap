@@ -1,0 +1,3 @@
+﻿doc_id,sent_id,sentence,char_len,sentiment,aspect,aspect_confidence,aspect_source
+0,0,고기가 입에서 살살 녹더라구요!,17,긍정적,맛,0.854,sbert
+0,1,재료가 신선하니 맛있었어요;),16,긍정적,맛,1.0,rule

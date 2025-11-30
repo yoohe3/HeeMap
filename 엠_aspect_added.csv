@@ -1,0 +1,2 @@
+﻿doc_id,sent_id,sentence,char_len,sentiment,aspect,aspect_confidence,aspect_source
+0,0,커피가 진해요,7,긍정적,목적,0.898,sbert

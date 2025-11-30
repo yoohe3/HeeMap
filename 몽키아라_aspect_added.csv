@@ -1,0 +1,3 @@
+﻿doc_id,sent_id,sentence,char_len,sentiment,aspect,aspect_confidence,aspect_source
+0,0,망포 최고존엄 맛집 고반식당 너무 맛있어요 ㅠㅠㅠ 다음에도 또 올게요 진짜 고사리랑 김치가 미치고 고기질도 넘.,62,긍정적,"맛,만족도,메뉴",1.0,rule
+0,1,조아요 사랑합니다 사장님,13,긍정적,서비스,1.0,rule

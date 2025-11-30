@@ -1,0 +1,2 @@
+﻿doc_id,sent_id,sentence,char_len,sentiment,aspect,aspect_confidence,aspect_source
+0,0,제 인생맛집입니다ㅎㅎ추천드려요~~,18,긍정적,"맛,만족도",1.0,rule

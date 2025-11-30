@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Naver Map 400 Stores</title>
+<style>#map{width:100%;height:100vh;}</style>
+<script src="https://openapi.map.naver.com/openapi/v3/maps.js?ncpClientId=${env.NCP_MAP_CLIENT_ID}"></script>
+</head>
+<body>
+<div id="map"></div>
+<script>
+fetch("stores.json")
+  .then(r=>r.json())
+  .then(stores=>{
+    // 중심은 첫 가게 기준, 없으면 기본값
+    let c=(stores.length>0&&stores[0].lat&&stores[0].lng)
+      ? new naver.maps.LatLng(stores[0].lat,stores[0].lng)
+      : new naver.maps.LatLng(37.25,127.07);
+
+    let map=new naver.maps.Map("map",{center:c,zoom:14});
+
+    stores.forEach(s=>{
+      if(!s.lat||!s.lng) return;
+      let m=new naver.maps.Marker({position:new naver.maps.LatLng(s.lat,s.lng),map:map,title:s.name});
+      let info=new naver.maps.InfoWindow({content:`<div style="padding:6px;">${s.name}</div>`});
+      naver.maps.Event.addListener(m,"click",()=>info.open(map,m));
+    });
+  });
+</script>
+</body>
+</html>
