@@ -1,0 +1,5 @@
+﻿doc_id,sent_id,sentence,char_len,sentiment,aspect,aspect_confidence,aspect_source
+0,0,맛좋고 조용하고 좋은데,12,긍정적,분위기,1.0,rule
+0,1,외부에서 가져온 술 먹는데 3만원은 좀 심한듯,25,부정적,음식량,0.898,sbert
+1,0,비싸고 맛없소 불친절해요,13,부정적,"가격,서비스",1.0,rule
+2,0,그렇게 맛있다고 생각이 안들어오,17,부정적,맛,1.0,rule
